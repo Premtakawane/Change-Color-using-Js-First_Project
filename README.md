@@ -8,8 +8,6 @@ A simple and interactive JavaScript mini-project that allows users to change the
 
 ## 📸 Project Preview
 
-![Background Color Changer](screenshot.png)
-
 ## ✨ Features
 
 - Change the webpage background color with a single click.
